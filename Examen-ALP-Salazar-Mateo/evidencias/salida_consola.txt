@@ -1,0 +1,33 @@
+======== EJECUCION 1 ========
+Registros recuperados: 3
+
+========================================
+ SISTEMA AULALOGIC
+========================================
+1. Registrar estudiante
+2. Listar estudiantes
+3. Buscar estudiante
+4. Generar reporte academico
+5. Guardar registros
+6. Salir
+========================================
+Seleccione una opcion: 2
+
+--- LISTADO DE ESTUDIANTES ---
+E001     | Mateo Salazar          | N1: 17.00 | N2: 16.00 | N3: 18.00 | Prom: 17.00 | APROBADO
+E002     | Ana Torres             | N1: 15.00 | N2: 14.00 | N3: 16.00 | Prom: 15.00 | APROBADO
+E003     | Luis Perez             | N1: 11.00 | N2: 10.00 | N3: 12.00 | Prom: 11.00 | SUPLETORIO
+
+Seleccione una opcion: 4
+
+--- REPORTE ACADEMICO ---
+Total estudiantes : 3
+Promedio general  : 14.33
+Aprobados         : 2
+Supletorio        : 1
+Reprobados        : 0
+Mejor promedio    : Mateo Salazar (17.00)
+
+Seleccione una opcion: 6
+Registros guardados correctamente en datos/estudiantes.txt
+Saliendo del sistema...

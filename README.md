@@ -31,14 +31,14 @@ Examen-ALP-Salazar-Mateo/
 |   `-- CasosDePrueba.md
 `-- evidencias/
     `-- salida_consola.txt
----
+```
 ## 4. Compilación y ejecución
 Desde la carpeta raíz del proyecto (importante, porque el programa usa la ruta relativa `datos/estudiantes.txt`):
 
 ```bash
 javac src/*.java
 java -cp src Main
----
+```
 ## 5. Funcionalidades implementadas
 - **Registro de estudiantes** con validación: código único, código y nombre no vacíos, calificaciones de 0 a 20 (se vuelve a pedir si son incorrectas).
 - **Procesamiento:** cálculo de promedio sin división entera y clasificación del estado académico del estudiante (`APROBADO`, `SUPLETORIO`, `REPROBADO`).
@@ -46,13 +46,13 @@ java -cp src Main
 - **Reporte académico:** total de estudiantes, promedio general, cantidad por estado y mejor promedio. Controla lista vacía.
 - **Persistencia en `datos/estudiantes.txt`** con `PrintWriter` / `FileWriter` y `BufferedReader` / `FileReader`, recuperación automática al iniciar, manejo de excepciones y tratamiento de archivo inexistente. El archivo se reescribe completo, sin duplicar registros.
 - **Menú** que se repite hasta elegir la opción 6; antes de salir se guardan los registros. Las opciones incorrectas no cierran el programa.
----
+
 ## 6. Limitaciones
 - El programa debe ejecutarse desde la carpeta raíz del proyecto.
 - Si el código ya existe al registrar, se cancela el registro y se vuelve al menú (no se vuelve a pedir el código).
 - Las líneas inválidas del archivo se omiten con un aviso en pantalla.
 - En caso de empate en el promedio máximo se muestra el primer estudiante registrado con ese valor.
----
+
 ## 7. Control de versiones
 1. Análisis y estructura inicial.
 2. Implementación de clases y registro.
